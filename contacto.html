@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto y reservas, Turquesa Café</title>
+<meta name="description" content="Reserva una mesa o haz un pedido por WhatsApp. Arauco 1031, Chillán, Región de Ñuble.">
+<!-- Propuesta de diseño: quitar esta línea al publicar el sitio oficial -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/contacto.js" defer></script>
+</head>
+<body>
+<header class="encabezado">
+  <a href="/" aria-label="Turquesa Café, inicio"><img src="/img/logo.png" alt="Turquesa Café" width="787" height="586"></a>
+  <nav aria-label="Principal">
+    <a href="/">Inicio</a>
+    <a href="https://drive.google.com/file/d/1XRCLq55MpULraGjXw9MI2IIytR3MZtKq/view?usp=drivesdk">Carta</a>
+    <a href="/contacto.html" aria-current="page">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <section class="partida hero-contacto">
+    <div>
+      <p class="estado" id="estado">Lunes a sábado, desde las 9:00</p>
+      <h1>Nos vemos pronto</h1>
+      <p class="direccion">Arauco 1031, Chillán<br>Región de Ñuble</p>
+      <div class="botones">
+        <a class="boton blanco" href="https://www.google.com/maps/search/?api=1&amp;query=Turquesa+Caf%C3%A9+Arauco+1031+Chill%C3%A1n">Cómo llegar</a>
+        <a class="boton linea-blanca" href="#reservar">Ordenar o reservar</a>
+      </div>
+    </div>
+    <img src="/img/torta.jpg" alt="Manos con un tenedor frente a un trozo de tarta de berries, un café y un macetero con el logo de Turquesa">
+  </section>
+
+  <section class="seccion fila reserva" id="reservar">
+    <form class="formulario" id="formulario">
+      <h2>Escríbenos para ordenar o reservar</h2>
+      <fieldset>
+        <legend>Qué necesitas</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="radio" name="tipo" value="mesa" checked><span>Reservar una mesa</span></label>
+          <label class="opcion"><input type="radio" name="tipo" value="pedido"><span>Hacer un pedido</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Día</legend>
+        <div class="opciones" id="dias"></div>
+      </fieldset>
+      <div class="fila detalles">
+        <div>
+          <label class="titulo" for="hora">Hora</label>
+          <select id="hora"></select>
+        </div>
+        <fieldset id="personas">
+          <legend>Personas</legend>
+          <div class="contador">
+            <button type="button" data-suma="-1" aria-label="Una persona menos">−</button>
+            <output id="cantidad">2</output>
+            <button type="button" data-suma="1" aria-label="Una persona más">+</button>
+          </div>
+        </fieldset>
+      </div>
+    </form>
+    <div class="mensaje">
+      <strong>Tu mensaje queda así</strong>
+      <p class="burbuja" id="mensaje" aria-live="polite">Hola, quiero reservar una mesa.</p>
+      <a class="boton" id="enviar" href="https://wa.me/56991643200">Enviar por WhatsApp</a>
+      <small>También puedes escribirnos directo al <a href="https://wa.me/56991643200">+56 9 9164 3200</a></small>
+    </div>
+  </section>
+
+  <section aria-label="Horario">
+    <img class="salon" src="/img/sala.jpg" loading="lazy" alt="El salón de Turquesa Café: mesas blancas, sillas turquesa y estantes con libros">
+    <div class="seccion fila horario">
+      <h2>Ven a visitarnos</h2>
+      <dl>
+        <div data-dias="1 2 3 4 5"><dt>Lunes a viernes</dt><dd>9:00 a 17:00</dd></div>
+        <div data-dias="6"><dt>Sábado</dt><dd>9:00 a 13:00</dd></div>
+        <div data-dias="0"><dt>Domingos y festivos</dt><dd>Cerrado</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="seccion instagram">
+    <div class="fila">
+      <h2>Síguenos en Instagram</h2>
+      <a href="https://www.instagram.com/turquesa_cafe">@turquesa_cafe</a>
+    </div>
+    <div class="galeria">
+      <img src="/img/latte.jpg" loading="lazy" alt="Latte con arte sobre hojas de otoño">
+      <img src="/img/tarta.jpg" loading="lazy" alt="Trozo de tarta de berries">
+      <img src="/img/crepe.jpg" loading="lazy" alt="Crepe verde relleno en plato blanco">
+      <img src="/img/galletas.jpg" loading="lazy" alt="Caja de galletas con tarjeta de Turquesa Café">
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <img src="/img/logo-blanco.png" alt="Turquesa Café" width="787" height="586">
+  <span>Desde 2014 creando recuerdos alrededor del café</span>
+  <span>Arauco 1031, Chillán</span>
+</footer>
+</body>
+</html>
